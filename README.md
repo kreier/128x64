@@ -8,3 +8,11 @@ That's the pinout of the connector:
 
 ![Hub HUB75E](docs/HUB75E.png)
 
+## Example on T-Display
+
+![image](https://kreier.github.io/t-display/starfield.gif)
+
+## Example on OLED
+
+![display](https://kreier.github.io/T400/t400plus.jpg)
+![robot](https://kreier.github.io/T400/T400lite.jpg)
